@@ -1,0 +1,12 @@
+# Astrolabe
+
+Astrolabe is a full-stack cognitive engineering platform.
+
+This repository is the source of truth for:
+- Backend (FastAPI)
+- Frontend (React static dashboard)
+- Integrations (LLM, Web Search)
+- Release builds
+- Termux installer
+
+Status: 🚧 Under active development
